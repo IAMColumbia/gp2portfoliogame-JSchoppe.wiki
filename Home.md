@@ -1,1 +1,1 @@
-Welcome to the gp2portfoliogame-JSchoppe wiki!
+Welcome to the Wiki for the Brute Drive gameplay prototype. This wiki explains the choices made and the systems implemented. For those new to the project interested in getting it working you can read the [QuickStart Guide](https://github.com/IAMColumbia/gp2portfoliogame-JSchoppe/wiki/Code-Architecture-:-Engine-Dependencies).
